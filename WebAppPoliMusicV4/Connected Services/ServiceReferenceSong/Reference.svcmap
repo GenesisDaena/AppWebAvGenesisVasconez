@@ -19,11 +19,11 @@
     <ServiceContractMappings />
   </ClientOptions>
   <MetadataSources>
-    <MetadataSource Address="http://localhost:62643/WebServiceSong.asmx" Protocol="http" SourceId="1" />
+    <MetadataSource Address="http://localhost:56131/WebServiceSong.asmx" Protocol="http" SourceId="1" />
   </MetadataSources>
   <Metadata>
-    <MetadataFile FileName="WebServiceSong.disco" MetadataType="Disco" ID="cd6ceac8-a7db-46dc-9024-c1e78837ee95" SourceId="1" SourceUrl="http://localhost:62643/WebServiceSong.asmx?disco" />
-    <MetadataFile FileName="WebServiceSong.wsdl" MetadataType="Wsdl" ID="4ef3810f-d36f-4e35-99a6-4c7048a8104f" SourceId="1" SourceUrl="http://localhost:62643/WebServiceSong.asmx?wsdl" />
+    <MetadataFile FileName="WebServiceSong.disco" MetadataType="Disco" ID="cd6ceac8-a7db-46dc-9024-c1e78837ee95" SourceId="1" SourceUrl="http://localhost:56131/WebServiceSong.asmx?disco" />
+    <MetadataFile FileName="WebServiceSong.wsdl" MetadataType="Wsdl" ID="4ef3810f-d36f-4e35-99a6-4c7048a8104f" SourceId="1" SourceUrl="http://localhost:56131/WebServiceSong.asmx?wsdl" />
   </Metadata>
   <Extensions>
     <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />

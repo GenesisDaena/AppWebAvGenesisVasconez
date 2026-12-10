@@ -112,10 +112,10 @@
     </bindingConfiguration>
   </bindingConfigurations>
   <endpoints>
-    <endpoint name="WebServiceSongSoap" contract="ServiceReferenceSong.WebServiceSongSoap" bindingType="basicHttpBinding" address="http://localhost:62643/WebServiceSong.asmx" bindingConfiguration="WebServiceSongSoap">
+    <endpoint name="WebServiceSongSoap" contract="ServiceReferenceSong.WebServiceSongSoap" bindingType="basicHttpBinding" address="http://localhost:56131/WebServiceSong.asmx" bindingConfiguration="WebServiceSongSoap">
       <properties>
         <property path="/address" isComplexType="false" isExplicitlyDefined="true" clrType="System.Uri, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-          <serializedValue>http://localhost:62643/WebServiceSong.asmx</serializedValue>
+          <serializedValue>http://localhost:56131/WebServiceSong.asmx</serializedValue>
         </property>
         <property path="/behaviorConfiguration" isComplexType="false" isExplicitlyDefined="false" clrType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
           <serializedValue />

@@ -239,10 +239,10 @@
   </wsdl:binding>
   <wsdl:service name="WebServiceSong">
     <wsdl:port name="WebServiceSongSoap" binding="tns:WebServiceSongSoap">
-      <soap:address location="http://localhost:62643/WebServiceSong.asmx" />
+      <soap:address location="http://localhost:56131/WebServiceSong.asmx" />
     </wsdl:port>
     <wsdl:port name="WebServiceSongSoap12" binding="tns:WebServiceSongSoap12">
-      <soap12:address location="http://localhost:62643/WebServiceSong.asmx" />
+      <soap12:address location="http://localhost:56131/WebServiceSong.asmx" />
     </wsdl:port>
   </wsdl:service>
 </wsdl:definitions>
