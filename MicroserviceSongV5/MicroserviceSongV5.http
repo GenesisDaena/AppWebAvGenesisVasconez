@@ -1,0 +1,46 @@
+@host = http://localhost:5018
+@contentType = application/json
+@songId = 7
+
+### Listar todas las canciones
+GET {{host}}/api/songs
+Accept: application/json
+
+### Obtener una canción por ID
+GET {{host}}/api/songs/1
+Accept: application/json
+
+### Registrar una nueva canción
+POST {{host}}/api/songs
+Content-Type: {{contentType}}
+
+{
+  "name": "Nueva Cancion",
+  "path": "../songFiles/nueva-cancion.mp3",
+  "plays": 0
+}
+
+### Actualizar una canción (ajusta @songId al ID creado)
+PUT {{host}}/api/songs/{{songId}}
+Content-Type: {{contentType}}
+
+{
+  "name": "Nueva Cancion Editada",
+  "path": "../songFiles/nueva-cancion-editada.mp3",
+  "plays": 10
+}
+
+### Eliminar una canción (ajusta @songId al ID creado)
+DELETE {{host}}/api/songs/{{songId}}
+
+### Ejemplo de validación (nombre vacío y reproducciones negativas)
+POST {{host}}/api/songs
+Content-Type: {{contentType}}
+
+{
+  "name": "",
+  "path": "",
+  "plays": -1
+}
+
+###

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PoliMusic · Song Microservice</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+    <div class="glow glow-violet" aria-hidden="true"></div>
+    <div class="glow glow-pink" aria-hidden="true"></div>
+    <div class="glow glow-cyan" aria-hidden="true"></div>
+
+    <main class="shell">
+        <header class="topbar">
+            <a class="brand" href="/">
+                <span class="brand-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                        <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+                    </svg>
+                </span>
+                <span class="brand-name">PoliMusic</span>
+            </a>
+            <span class="brand-tag">Song Microservice · v1</span>
+        </header>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="dot"></span> API REST disponible</span>
+                <h1>Tu catálogo musical, <span class="gradient-text">simple y ordenado.</span></h1>
+                <p class="lead">
+                    Microservicio REST para consultar, registrar, actualizar y eliminar canciones de la tabla
+                    <code>TBL_SONG</code>, construido con ASP.NET Core Minimal APIs y Entity Framework Core.
+                </p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="/swagger">
+                        Explorar Swagger UI
+                        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
+                    <a class="btn btn-ghost" href="/swagger/v1/swagger.json" target="_blank" rel="noopener">Ver contrato OpenAPI</a>
+                </div>
+                <ul class="stack" aria-label="Tecnologías utilizadas">
+                    <li>.NET 10</li>
+                    <li>Minimal APIs</li>
+                    <li>EF Core</li>
+                    <li>SQL Server</li>
+                    <li>Swagger / OpenAPI</li>
+                </ul>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="vinyl">
+                    <div class="vinyl-label">
+                        <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor">
+                            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="equalizer">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="endpoints" aria-labelledby="endpoints-title">
+            <div class="section-head">
+                <h2 id="endpoints-title">Endpoints</h2>
+                <code>/api/songs</code>
+            </div>
+            <ul class="endpoint-list">
+                <li><span class="method get">GET</span><code>/api/songs</code><span class="desc">Lista todas las canciones</span></li>
+                <li><span class="method get">GET</span><code>/api/songs/{id}</code><span class="desc">Obtiene una canción por su ID</span></li>
+                <li><span class="method post">POST</span><code>/api/songs</code><span class="desc">Registra una nueva canción</span></li>
+                <li><span class="method put">PUT</span><code>/api/songs/{id}</code><span class="desc">Actualiza una canción existente</span></li>
+                <li><span class="method delete">DELETE</span><code>/api/songs/{id}</code><span class="desc">Elimina una canción por su ID</span></li>
+            </ul>
+        </section>
+
+        <footer>
+            <span>PoliMusic · Song Microservice</span>
+            <span>BDD_PoliMusic_Song · Tabla TBL_SONG</span>
+        </footer>
+    </main>
+</body>
+</html>
